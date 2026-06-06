@@ -27,6 +27,7 @@ const PROJECTS: Project[] = [
       "React Hook Form",
       "Plasmic",
     ],
+    url: "https://runtheday.com/",
   },
   {
     num: "02",
@@ -34,6 +35,7 @@ const PROJECTS: Project[] = [
     period: "Jul 2024 – Feb 2025",
     desc: "Led UI development from the ground up for a multi-role learning platform spanning Admin, Company Admin, Trainer, and Learner. Designed role-specific flows and a responsive, engaging interface with Styled Components and shadcn/ui.",
     chips: ["React", "Zustand", "Styled Components", "shadcn/ui"],
+    url: "https://learnloft.com/leadership-growth-plan/",
   },
   {
     num: "03",
@@ -48,6 +50,7 @@ const PROJECTS: Project[] = [
     period: "Sep 2022 – Feb 2024",
     desc: "A learning management system for Tata AIA with super-admin, admin, trainer, and learner roles. Implemented secure onboarding, granular permissions, and end-to-end user and learning management.",
     chips: ["React", "JavaScript", "jQuery", "LMS"],
+    url : "https://vacademy.tataaia.com/"
   },
 ];
 

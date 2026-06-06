@@ -45,12 +45,12 @@ export default function Contact() {
                 in/riyachaudhary13 <span className="arrow">↗</span>
               </span>
             </a>
-            <a className="contact-link" href="tel:+918077522471" data-cursor>
+            {/* <a className="contact-link" href="tel:+918077522471" data-cursor>
               <span className="k">Phone</span>
               <span className="v">
                 +91 80775 22471 <span className="arrow">↗</span>
               </span>
-            </a>
+            </a> */}
           </div>
         </Reveal>
       </div>

@@ -10,7 +10,7 @@ const CATEGORIES = [
   {
     ix: "07",
     title: "AI",
-    items: ["Prompt Engineering", "MCP", "AI-Assisted Development", "Agentic Workflows", "skills.md"],
+    items: ["Prompt Engineering", "MCP", "AI-Assisted Development", "Agentic Workflows", "Skills.md"],
   },
   { ix: "08", title: "AI Tools", items: ["Codex", "Cursor", "Copilot", "Claude Code", "Gemini"] },
 ];

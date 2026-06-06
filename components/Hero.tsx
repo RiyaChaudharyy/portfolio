@@ -23,7 +23,7 @@ export default function Hero() {
 
       <div className="wrap">
         <p className="hero-eyebrow anim d0">
-          <span className="pulse" /> Front-End Developer · React Specialist
+          <span className="pulse" /> Front-End Developer
         </p>
 
         <h1 className="anim d1">
