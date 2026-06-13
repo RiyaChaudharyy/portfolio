@@ -3,6 +3,7 @@ import { Instrument_Serif, Sora, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Atmosphere from "@/components/Atmosphere";
+import { Analytics } from "@vercel/analytics/next"
 
 /* ---- Fonts (optimized & self-hosted by next/font) ---- */
 const display = Instrument_Serif({
@@ -69,6 +70,7 @@ export default function RootLayout({
         <Atmosphere />
         <Nav />
         {children}
+          <Analytics />
       </body>
     </html>
   );
